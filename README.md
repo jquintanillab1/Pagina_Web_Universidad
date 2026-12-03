@@ -23,3 +23,7 @@ Sección de ubicación en Inicio y enlaces desde todas las páginas. El botón u
 
 ## Versión 8
 Portada compacta; páginas independientes intecap.html, fire-marching-band.html, vida-estudiantil.html y admisiones.html. Se mantienen los recursos de V7 y el enlace oficial de Maps. Los datos no confirmados siguen señalados en las páginas de detalle. Noticias se encuentran en Vida estudiantil.
+
+V10: pie de página compacto en las ocho páginas, accesos a Facebook, Google Maps y Waze. Iconos de Facebook y Waze de Font Awesome; icono de Maps recreado localmente.
+
+V12: Admisiones ampliada. Los documentos, evaluaciones y Open House requieren confirmación institucional; los enlaces de solicitud son correos, no descargas ficticias.
